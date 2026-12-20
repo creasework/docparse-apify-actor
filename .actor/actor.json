@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "docparse-invoice-ocr",
+  "title": "Invoice & Receipt OCR to JSON / CSV / FEC — Deterministic Parser",
+  "description": "Extract vendor, EU VAT, French SIRET/SIREN, invoice number, dates, totals, IBAN/BIC, and line items from PDF/image invoices or raw text. Zero third-party LLM calls.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "categories": [
+    "AI",
+    "AUTOMATION",
+    "FINANCE"
+  ]
+}

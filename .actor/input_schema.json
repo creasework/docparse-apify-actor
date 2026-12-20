@@ -1,0 +1,36 @@
+{
+  "title": "DocParse Invoice & Receipt OCR Input",
+  "description": "Provide public PDF/image invoice URLs (max 50/run) and/or raw invoice text to extract structured JSON, accounting CSV, or DGFiP 18-column French FEC.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Invoice / Receipt URLs",
+      "type": "array",
+      "description": "List of public http(s) URLs pointing to PDF, PNG, JPEG, WebP, or TXT invoices/receipts (max 50 per run).",
+      "editor": "stringList",
+      "prefill": []
+    },
+    "rawText": {
+      "title": "Raw Invoice Text (optional)",
+      "type": "string",
+      "description": "Optional pasted invoice/receipt text to parse directly (great for quick tests or email bodies).",
+      "editor": "textarea"
+    },
+    "format": {
+      "title": "Output Format",
+      "type": "string",
+      "description": "Dataset items always include structured JSON fields. Select csv or fec to also save combined export files in the Key-Value Store.",
+      "enum": ["json", "csv", "fec"],
+      "enumTitles": ["JSON (Dataset)", "CSV + JSON (Key-Value Store)", "French FEC + JSON (Key-Value Store)"],
+      "default": "json"
+    },
+    "apiKey": {
+      "title": "DocParse API Key (optional)",
+      "type": "string",
+      "description": "Bring your own DocParse key (dp_...) to use your direct monthly subscription credits (from €29/mo, 2 months free annual). Leave empty to auto-mint a free 15-doc/month key.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  }
+}

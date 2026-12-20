@@ -1,0 +1,19 @@
+{
+  "name": "docparse-apify-actor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Deterministic PDF/image invoice & receipt extractor to JSON, CSV, and French FEC via DocParse (zero third-party LLM calls).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "check": "node --check src/main.js"
+  },
+  "author": "Creasework <hello@creasework.com>",
+  "license": "MIT",
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
