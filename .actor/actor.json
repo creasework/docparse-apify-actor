@@ -8,6 +8,7 @@
     "templateId": "js-start"
   },
   "input": "./input_schema.json",
+  "output": "./output_schema.json",
   "dockerfile": "../Dockerfile",
   "categories": [
     "AI",

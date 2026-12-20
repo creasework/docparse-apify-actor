@@ -1,0 +1,31 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "DocParse Invoice & Receipt OCR Output",
+  "description": "Structured JSON invoice/receipt dataset rows plus optional combined CSV, French FEC, and run summary files in the Key-Value Store.",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Parsed Invoices Dataset",
+      "description": "One row per invoice/receipt with vendor, EU VAT, French SIRET/SIREN, invoice number, dates, totals, IBAN/BIC, line_items, confidence, and warnings.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run Summary",
+      "description": "JSON summary with succeeded/failed counts, output format, docs, pricing, and direct upgrade links.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    },
+    "csvExport": {
+      "type": "string",
+      "title": "Combined Accounting CSV (when format=csv)",
+      "description": "Merged CSV accounting export for all successfully parsed documents.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/output.csv"
+    },
+    "fecExport": {
+      "type": "string",
+      "title": "Combined French FEC Export (when format=fec)",
+      "description": "Merged DGFiP 18-column French FEC export for all successfully parsed documents.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/output.fec"
+    }
+  }
+}

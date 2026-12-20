@@ -95,6 +95,7 @@ async function parseRawText(text, apiKey) {
 }
 
 await Actor.init();
+let didFail = false;
 
 try {
   const input = (await Actor.getInput()) || {};
@@ -146,7 +147,7 @@ try {
       await Actor.pushData(row);
       if (format === 'csv' && json.csv) combinedCsv = appendCombined(combinedCsv, json.csv);
       if (format === 'fec' && json.fec) combinedFec = appendCombined(combinedFec, json.fec);
-      await safeChargeInvoiceParsed();
+      if (!userKey) await safeChargeInvoiceParsed();
       succeeded++;
     } catch (err) {
       failed++;
@@ -179,6 +180,9 @@ try {
   });
 
   log.info(`DocParse run complete: ${succeeded} succeeded, ${failed} failed.`);
+} catch (err) {
+  didFail = true;
+  await Actor.fail(err?.message || String(err));
 } finally {
-  await Actor.exit();
+  if (!didFail) await Actor.exit();
 }
