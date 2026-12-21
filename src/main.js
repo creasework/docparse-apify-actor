@@ -13,7 +13,7 @@ async function mintFreeKey() {
   if (!res.ok || !body.key) {
     throw new Error(
       `Could not mint a free DocParse key (HTTP ${res.status}): ${body.error || 'unknown error'}. ` +
-      `Provide your own apiKey or subscribe at ${BASE}/buy/instant?pack=starter_monthly&ref=apify`,
+      `Provide your own apiKey or subscribe at ${BASE}/pricing?ref=apify`,
     );
   }
   log.info(`Auto-minted free DocParse key (${body.credits ?? 15} docs/month).`);
@@ -138,7 +138,7 @@ try {
           ok: false,
           status: res.status,
           error: json.error || `HTTP ${res.status}`,
-          upgrade_url: `${BASE}/buy/instant?pack=starter_monthly&ref=apify`,
+          upgrade_url: `${BASE}/pricing?ref=apify`,
         });
         continue;
       }
@@ -175,8 +175,8 @@ try {
     format,
     docs_url: `${BASE}/docs`,
     pricing_url: `${BASE}/pricing`,
-    upgrade_starter: `${BASE}/buy/instant?pack=starter_monthly&ref=apify`,
-    upgrade_pro: `${BASE}/buy/instant?pack=pro_monthly&ref=apify`,
+    upgrade_starter: `${BASE}/pricing?ref=apify`,
+    upgrade_pro: `${BASE}/pricing?ref=apify`,
   });
 
   log.info(`DocParse run complete: ${succeeded} succeeded, ${failed} failed.`);

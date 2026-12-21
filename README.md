@@ -13,8 +13,8 @@ Deterministic extraction for **PDF invoices, scanned PDFs, receipt photos (PNG/J
 
 Use your direct **DocParse** subscription (`apiKey` input field) for flat monthly EUR pricing (**2 months free annual**) and **zero Apify compute overhead**:
 
-- **Starter €29/mo** (500 docs/mo) · [Start Starter →](https://docparse.creasework.com/buy/instant?pack=starter_monthly&ref=apify)
-- **Pro €79/mo** (2,500 docs/mo, JSON/CSV/FEC + URL fetch & OCR) · [Start Pro →](https://docparse.creasework.com/buy/instant?pack=pro_monthly&ref=apify)
+- **Starter €29/mo** (500 docs/mo) · [View Starter →](https://docparse.creasework.com/pricing?ref=apify)
+- **Pro €79/mo** (2,500 docs/mo, JSON/CSV/FEC + URL fetch & OCR) · [View Pro →](https://docparse.creasework.com/pricing?ref=apify)
 - **Agency €199/mo** (10,000 docs/mo) · [All Plans & 5-Second Live Demo →](https://docparse.creasework.com/pricing)
 
 ---
@@ -39,3 +39,5 @@ The `invoice_parsed` event is only triggered **strictly after** DocParse returns
 - OpenAPI 3.1: https://docparse.creasework.com/openapi.json
 - CLI: https://github.com/creasework/docparse-cli
 - Support: `hello@creasework.com`
+
+> **Founding Member rate:** 20% off first 3 months auto-applied at checkout via `FOUNDING20`.
