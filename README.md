@@ -11,11 +11,12 @@ Deterministic extraction for **PDF invoices, scanned PDFs, receipt photos (PNG/J
 
 ### High-Volume or Monthly Accounting Automation?
 
-Use your direct **DocParse** subscription (`apiKey` input field) for flat monthly EUR pricing (**2 months free annual**) and **zero Apify compute overhead**:
+Use your direct **DocParse** subscription (`apiKey` input field) for flat monthly EUR pricing (**20% off first 3 mo via `FOUNDING20` auto-applied · 2 months free annual**) and **zero Apify compute overhead**:
 
-- **Starter €29/mo** (500 docs/mo) · [View Starter →](https://docparse.creasework.com/pricing?ref=apify)
-- **Pro €79/mo** (2,500 docs/mo, JSON/CSV/FEC + URL fetch & OCR) · [View Pro →](https://docparse.creasework.com/pricing?ref=apify)
-- **Agency €199/mo** (10,000 docs/mo) · [All Plans & 5-Second Live Demo →](https://docparse.creasework.com/pricing)
+- **Solo €7.20/mo** *(reg. €9/mo, €90/yr)* — 120 docs/mo · [View Solo →](https://docparse.creasework.com/pricing?ref=apify)
+- **Starter €23.20/mo** *(reg. €29/mo, €290/yr)* — 500 docs/mo · [View Starter →](https://docparse.creasework.com/pricing?ref=apify)
+- **Pro €63.20/mo** *(reg. €79/mo, €790/yr)* — 2,500 docs/mo, JSON/CSV/FEC + URL fetch & OCR · [View Pro →](https://docparse.creasework.com/pricing?ref=apify)
+- **Agency €159.20/mo** *(reg. €199/mo, €1,990/yr)* — 10,000 docs/mo · [All Plans & 5-Second Live Demo →](https://docparse.creasework.com/pricing)
 
 ---
 
